@@ -24,7 +24,7 @@
     "drizzle-orm": "^0.38.4",
     "jose": "^5.10.0",
     "lucide-react": "^0.475.0",
-    "next": "^15.3.3",
+    "next": "15.3.8",
     "postgres": "^3.4.7",
     "radix-ui": "^1.4.2",
     "react": "^19.1.0",
